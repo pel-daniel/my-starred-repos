@@ -1155,6 +1155,7 @@
 
 ## js 
 
+- [nudeps/nudeps](https://github.com/nudeps/nudeps) - The DX of a bundler, none of the friction and complexity. Dare to let your dependencies go naked!
 - [dyatko/arkit](https://github.com/dyatko/arkit) - JavaScript architecture diagrams and dependency graphs
 
 ## json 
