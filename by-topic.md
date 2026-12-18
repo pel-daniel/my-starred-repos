@@ -1968,7 +1968,6 @@
 - [rtfeldman/dreamwriter](https://github.com/rtfeldman/dreamwriter) - (NOTE! This has not been updated since Elm 0.15.1.) Streamlined long-form writing software. Written in Elm.
 - [joefiorini/hi-elm](https://github.com/joefiorini/hi-elm) - 
 - [Dobiasd/Maze](https://github.com/Dobiasd/Maze) - Test your mouse precision skills with this simple maze game.
-- [ExCasts/episodes](https://github.com/ExCasts/episodes) - Source code for ExCasts episodes
 - [deadfoxygrandpa/elm-test](https://github.com/deadfoxygrandpa/elm-test) - A unit testing framework for Elm
 - [pixie-lang/pixie](https://github.com/pixie-lang/pixie) - A small, fast, native lisp with "magical" powers
 - [stevekrouse/hs.js](https://github.com/stevekrouse/hs.js) - 
