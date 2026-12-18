@@ -244,7 +244,6 @@
 - [chvanikoff/reph](https://github.com/chvanikoff/reph) - React/Redux + Phoenix (Elixir)
 - [henrik/toolbox](https://github.com/henrik/toolbox) - A site to list Hex packages by category.
 - [CultivateHQ/seat_saver](https://github.com/CultivateHQ/seat_saver) - Phoenix and Elm combined!
-- [ExCasts/episodes](https://github.com/ExCasts/episodes) - Source code for ExCasts episodes
 - [hahuang65/beaker](https://github.com/hahuang65/beaker) - A mirror for https://git.sr.ht/~hwrd/beaker
 - [lehoff/acquirex](https://github.com/lehoff/acquirex) - Elixir implementation of the logic for the board game Acquire. Presented at NDC Oslo 2015 - see video:
 - [lexmag/simetric](https://github.com/lexmag/simetric) - String similarity metrics for Elixir
