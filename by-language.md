@@ -929,7 +929,6 @@
 ## R 
 
 - [Viri-Rios/NoEsNormal](https://github.com/Viri-Rios/NoEsNormal) - 
-- [jhelvy/splitKbCompare](https://github.com/jhelvy/splitKbCompare) - An interactive tool for comparing layouts of different split mechanical keyboards
 
 ## Racket 
 
@@ -1109,6 +1108,7 @@
 ## Svelte 
 
 - [threlte/threlte](https://github.com/threlte/threlte) - 3D framework for Svelte
+- [jhelvy/splitKbCompare](https://github.com/jhelvy/splitKbCompare) - An interactive tool for comparing layouts of different split mechanical keyboards
 
 ## Swift 
 
