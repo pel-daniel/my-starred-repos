@@ -924,6 +924,7 @@
 - [lengstrom/fast-style-transfer](https://github.com/lengstrom/fast-style-transfer) - TensorFlow CNN for fast style transfer ⚡🖥🎨🖼
 - [asweigart/tortuga](https://github.com/asweigart/tortuga) - Une mise en œuvre espagnole du module de turtle.py de Python.
 - [pixie-lang/pixie](https://github.com/pixie-lang/pixie) - A small, fast, native lisp with "magical" powers
+- [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) - Papers from the computer science community to read and discuss.
 - [j-mcnally/ansible-rails](https://github.com/j-mcnally/ansible-rails) - A collection of playbooks for getting your rails stack up and running fast!
 
 ## R 
@@ -1096,7 +1097,6 @@
 - [alonswartz/trackpoint](https://github.com/alonswartz/trackpoint) - How to integrate a trackpoint in a mechanical keyboard
 - [gazorby/fish-abbreviation-tips](https://github.com/gazorby/fish-abbreviation-tips) - 💡 Help you remembering your abbreviations
 - [rtitmuss/torn](https://github.com/rtitmuss/torn) - Torn keyboard
-- [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) - Papers from the computer science community to read and discuss.
 
 ## Smalltalk 
 
