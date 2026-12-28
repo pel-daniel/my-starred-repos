@@ -1475,6 +1475,7 @@
 
 ## operating-system 
 
+- [moxonhq/moxon-os](https://github.com/moxonhq/moxon-os) - Moxon: an open-source operating system for people who make things. Runs on a Raspberry Pi 4.
 - [opuntiaOS-Project/opuntiaOS](https://github.com/opuntiaOS-Project/opuntiaOS) - opuntiaOS - an operating system targeting x86, ARM and RISC-V.
 - [SerenityOS/serenity](https://github.com/SerenityOS/serenity) - The Serenity Operating System 🐞
 - [skift-org/skift](https://github.com/skift-org/skift) - 🥑 A modern delightful operating system (mirror)
@@ -1484,7 +1485,6 @@
 
 - [notaroomba/keybytes](https://github.com/notaroomba/keybytes) - A truly modular keyboard
 - [moznion/cccc](https://github.com/moznion/cccc) - A tool/library for measurement of "C"ognitive "C"omplexity and "C"yclomatic "C"omplexity
-- [IdealOS/m7](https://github.com/IdealOS/m7) - IdealOS Mark 7
 - [gaoypeng/3dcodeverse](https://github.com/gaoypeng/3dcodeverse) - Official Codebase of 3DCodeVerse
 - [alexwarth/sutherland](https://github.com/alexwarth/sutherland) - 
 - [jimmyhmiller/jim](https://github.com/jimmyhmiller/jim) - 
@@ -2251,6 +2251,7 @@
 
 ## raspberry-pi 
 
+- [moxonhq/moxon-os](https://github.com/moxonhq/moxon-os) - Moxon: an open-source operating system for people who make things. Runs on a Raspberry Pi 4.
 - [SPIRIT-org/SPIRIT](https://github.com/SPIRIT-org/SPIRIT) - Smartphone based on the Raspberry Pi CM 5.
 - [jaromaz/MacintoshPi](https://github.com/jaromaz/MacintoshPi) - MacintoshPi is a project that allows running full-screen versions of Apple's Mac OS 7, Mac OS 8 and Mac OS 9 with sound, active online connection and modem emulation under Raspberry Pi.
 - [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.
@@ -2369,6 +2370,7 @@
 
 ## rust 
 
+- [moxonhq/moxon-os](https://github.com/moxonhq/moxon-os) - Moxon: an open-source operating system for people who make things. Runs on a Raspberry Pi 4.
 - [leandrocp/lumis](https://github.com/leandrocp/lumis) - One syntax highlighter, 8 runtimes. Powered by Tree-sitter and Neovim themes.
 - [eval-exec/neomacs](https://github.com/eval-exec/neomacs) - NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility
 - [lasantosr/intelli-shell](https://github.com/lasantosr/intelli-shell) - Like IntelliSense, but for shells
@@ -2569,6 +2571,7 @@
 
 ## typescript 
 
+- [moxonhq/moxon-os](https://github.com/moxonhq/moxon-os) - Moxon: an open-source operating system for people who make things. Runs on a Raspberry Pi 4.
 - [leandrocp/lumis](https://github.com/leandrocp/lumis) - One syntax highlighter, 8 runtimes. Powered by Tree-sitter and Neovim themes.
 - [molefrog/wouter](https://github.com/molefrog/wouter) - 🥢 A minimalist-friendly ~2.2KB routing for React and Preact
 - [Pardesco/hypernovum](https://github.com/Pardesco/hypernovum) - Agent Ops for your second brain - a 3D IDE for Obsidian built on Three.js. Visualize your vault as a code city, dispatch AI coding agents (Claude Code, Codex, Antigravity), post research quests, and w
