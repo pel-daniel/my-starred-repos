@@ -1007,7 +1007,7 @@
 ## Rust 
 
 - [moznion/cccc](https://github.com/moznion/cccc) - A tool/library for measurement of "C"ognitive "C"omplexity and "C"yclomatic "C"omplexity
-- [IdealOS/m7](https://github.com/IdealOS/m7) - IdealOS Mark 7
+- [moxonhq/moxon-os](https://github.com/moxonhq/moxon-os) - Moxon: an open-source operating system for people who make things. Runs on a Raspberry Pi 4.
 - [jimmyhmiller/jim](https://github.com/jimmyhmiller/jim) - 
 - [leandrocp/lumis](https://github.com/leandrocp/lumis) - One syntax highlighter, 8 runtimes. Powered by Tree-sitter and Neovim themes.
 - [eval-exec/neomacs](https://github.com/eval-exec/neomacs) - NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility
